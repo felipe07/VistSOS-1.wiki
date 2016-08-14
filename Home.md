@@ -75,8 +75,127 @@ Specific parameters for histogram chart:
 | aggregateInterval | Time interval used to aggregate the observations. | ISO 8601 duration. (e.g.: P1DT = 1 Day, PT12H = 12 hours). |Yes |
 | aggregateFunction | Function used to compute the value of the aggregation on each time interval. | AVG, SUM, MAX, MIN	| Yes |
 
-
 ## Examples
+
+Line and Multi-series chart:
+
+```html
+<div id="f2a24b61">
+    <istsos-chart type="line"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature"
+     from="2014-05-07T00:00"
+     until="2014-05-08T00:00"
+     width="500"
+     height="250"
+     divId="f2a24b61">
+    </istsos-chart>
+</div>
+```
+
+```html
+<div id="f2a24b61">
+    <istsos-chart type="line"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="temporary"
+     procedures="BELLINZONA,GRABOW"
+     property="air-temperature"
+     from="2014-05-04T00:00"
+     until="2014-05-05T23:00"
+     width="500"
+     height="250"
+     divId="f2a24b61">
+    </istsos-chart>
+</div>
+```
+Note: The difference between line and multi-series chart is the list of procedures passed as a parameter. For line it will be only one procedure and for multi-series it can be more than one.
+
+Multi-variable chart:
+
+```html
+<div id="f2a24b63">
+    <istsos-chart type="multivariable"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature,air-relative-humidity"
+     from="2014-05-07T00:00"
+     until="2014-05-07T10:00"
+     width="500"
+     height="250"
+     divId="f2a24b63">
+    </istsos-chart>
+</div>
+```
+
+Overview-detail chart:
+
+```html
+<div id="f2a24b64">
+    <istsos-chart type="overview-detail"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature"
+     from="2014-05-07T00:00"
+     until="2014-05-15T23:00"
+     width="700"
+     height="250"
+     divId="f2a24b64">
+    </istsos-chart>
+</div>
+```
+
+Single bar histogram chart
+
+```html
+<div id="f2a24b65">
+    <istsos-chart type="histogram"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature"
+     from="2014-04-01T00:46:00"
+     until="2014-05-07T23:46:00"
+     aggregateInterval="PT12H"
+     aggregateFunction="AVG"
+     width="550"
+     height="250"
+     color="#00A800"
+     color2="black"
+     divId="f2a24b65">
+    </istsos-chart>
+</div>
+```
+Note: In the single bar histogram in example two parameters (color and color2) are passed to define the bar and hover effect color respectively.
+
+Multiple bar histogram chart
+
+```html
+<div id="f2a24b62">
+    <istsos-chart type="histogram"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="temporary"
+     procedures="BELLINZONA,GRABOW"
+     property="air-temperature"
+     from="2014-05-04T00:00"
+     until="2014-05-05T23:00"
+     aggregateInterval="PT12H"
+     aggregateFunction="AVG"
+     width="550"
+     height="250"
+     divId="f2a24b62">
+    </istsos-chart>
+</div>
+```
 
 ## Related links
 
