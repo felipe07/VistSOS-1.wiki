@@ -4,14 +4,14 @@ The VistSOS data visualization framework will allow users to configure and custo
 
 To use VistSOS modify your HTML document like this:
 
-1. Inside the head section include:
+Inside the head section include:
 
 ```html
 <script src="../bower_components/webcomponentsjs/webcomponents.min.js"></script>
 <link rel="import" href="default-widget.html" async>
 ```
 
-2. Inside the body of the HTML document include a declaration of a chart with some parameters, e.g.
+Then inside the body of the HTML document include a declaration of a chart with some parameters, e.g.
 
 ```html
 <div id="f2a24b61">
