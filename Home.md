@@ -1,6 +1,6 @@
 The VistSOS data visualization framework will allow users to configure and customize static and dynamic charts populated with data coming from istSOS. This visualizations can be included in external websites as Web Components with minimum configuration effort.
 
-# How to use it
+## How to use it
 
 To use VistSOS modify your HTML document like this:
 
@@ -29,4 +29,46 @@ To use VistSOS modify your HTML document like this:
     </istsos-chart>
   </div>
 ```
+The previous example define the configuration for a line chart populated with observations taken during the period 2014-05-07T00:00 until 2014-05-08T00:00 and stored in the server http://istsos.org/istsos for offering and procedure BELLINZONA.
+
 Note: the id of the div and the parameter 'divId' of the istsos-chart element should match.
+
+## Documentation
+
+The property 'type' can take one of the following values:
+
+* line
+* multivariable
+* overview-detail
+* histogram
+
+The observed properties supported are:
+
+* air-rainfall
+* air-relative-humidity
+* air-temperature
+* air-wind-velocity
+* river-discharge
+* river-height
+* soil-evapotranspiration
+* solar-radiation
+
+Common parameters for all charts:
+
+| Parameter  | Description                           | Allowed values / Format                        | Mandatory  |
+| :----------| :-------------------------------------| :----------------------------------------------| :----------|
+| type       | Type of the chart.                    | [line|multivariable|overview-detail|histogram] | Yes        |
+| server     | A valid istSOS server URL.	     | URL	                                      | Yes        |
+| offering   | Name of the offering.                 | Offering name.                                 | Yes        |
+| procedures | A comma-separated list of procedures. | Procedure name.  	                      | Yes        |
+| property   | A comma-separated list of properties. | Property name.                                 | Yes        |
+| from	     | Initial date of the time series.      | ISO 8601 format with optional time zone offset: YYYY-MM-DDTHH:MM:SS ±hhmm | Yes        |
+| until	     | Final date of the time series.        | ISO 8601 format with optional time zone offset: YYYY-MM-DDTHH:MM:SS ±hhmm | Yes        |
+| divId	     | Id of the div containing the chart.   | String representing the id of div.	      | Yes        |
+
+
+## Examples
+
+## Related links
+
+[istSOS documentation](http://istsos.org/en/latest/doc/)
