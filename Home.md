@@ -1,6 +1,6 @@
 The VistSOS data visualization framework will allow users to configure and customize static and dynamic charts populated with data coming from istSOS. This visualizations can be included in external websites as Web Components with minimum configuration effort.
 
-## VistSOS components diagram
+## VistSOS component diagram
 
 In the following diagram it is possible to visualize the main VistSOS components and the relations among them:
 
