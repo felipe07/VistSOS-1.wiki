@@ -211,6 +211,12 @@ Multiple bar histogram chart
 </div>
 ```
 
+## VistSOS components diagram
+
+In the following diagram it is possible to visualize the main VistSOS components and the relations among them:
+
+![VistSOS component diagram](https://github.com/felipe07/VistSOS-1/blob/master/media/vistsos-diagram-transparent.png)
+
 ## Related links
 
 * [istSOS documentation](http://istsos.org/en/latest/doc/)
