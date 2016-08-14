@@ -79,6 +79,8 @@ Specific parameters for histogram chart:
 
 Line and Multi-series chart:
 
+![Line chart](https://github.com/felipe07/VistSOS-1/blob/master/media/line-chart.png)
+
 ```html
 <div id="f2a24b61">
     <istsos-chart type="line"
