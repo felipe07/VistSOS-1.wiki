@@ -1,4 +1,4 @@
-This section contains a list of pending features to be implemented and a list of bugs discovered during the development of VistSOS as a sponsored project by istSOS during the Google Summer of Code 2016. 
+This section contains a list of features to be implemented and a list of bugs discovered during the development of VistSOS as a sponsored project by istSOS during the Google Summer of Code 2016. 
 
 ## Features
 
