@@ -33,6 +33,8 @@ The previous example define the configuration for a line chart populated with ob
 
 Note: the id of the div and the parameter 'divId' of the istsos-chart element should match.
 
+NOTE FOR FIREFOX: If the charts are not visible, got to the url 'about:config' and search for 'dom.webcomponents.enabled', then set the value of this characteristic to false.
+
 ## Documentation
 
 The property 'type' can take one of the following values:
