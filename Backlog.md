@@ -16,5 +16,5 @@ This section contains a list of features to be implemented and a list of bugs di
 
 | Code | Description                           | Component | Frequency |
 | :--- | :------------------------------------ | :---------| :----------------------|
-| B001 | Tooltip does not appear at the beginning of the line | line chart. | Not always, depends on the time range of the chart. |
+| B001 | Tooltip does not appear at the beginning of the line. | line chart. | Not always, depends on the time range of the chart. |
 | B002 | Multiple bar histogram appears out of order if a procedure does not have aggregate for a specific period. | histogram chart. | Always if the described conditions are present. |
