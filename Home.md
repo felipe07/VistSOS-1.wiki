@@ -55,16 +55,16 @@ The observed properties supported are:
 
 Common parameters for all charts:
 
-| Parameter  | Description                           | Allowed values / Format                        | Mandatory  |
-| :----------| :-------------------------------------| :----------------------------------------------| :----------|
-| type       | Type of the chart.                    | [line|multivariable|overview-detail|histogram] | Yes        |
-| server     | A valid istSOS server URL.	     | URL	                                      | Yes        |
-| offering   | Name of the offering.                 | Offering name.                                 | Yes        |
-| procedures | A comma-separated list of procedures. | Procedure name.  	                      | Yes        |
-| property   | A comma-separated list of properties. | Property name.                                 | Yes        |
+| Parameter  | Description                           | Allowed values / Format                         | Mandatory  |
+| :----------| :-------------------------------------| :---------------------------------------------- | :----------|
+| type       | Type of the chart.                    | line, multivariable, overview-detail, histogram | Yes        |
+| server     | A valid istSOS server URL.	     | URL	                                       | Yes        |
+| offering   | Name of the offering.                 | Offering name.                                  | Yes        |
+| procedures | A comma-separated list of procedures. | Procedure name.  	                       | Yes        |
+| property   | A comma-separated list of properties. | Property name.                                  | Yes        |
 | from	     | Initial date of the time series.      | ISO 8601 format with optional time zone offset: YYYY-MM-DDTHH:MM:SS ±hhmm | Yes        |
 | until	     | Final date of the time series.        | ISO 8601 format with optional time zone offset: YYYY-MM-DDTHH:MM:SS ±hhmm | Yes        |
-| divId	     | Id of the div containing the chart.   | String representing the id of div.	      | Yes        |
+| divId	     | Id of the div containing the chart.   | String representing the id of div.	       | Yes        |
 
 
 ## Examples
