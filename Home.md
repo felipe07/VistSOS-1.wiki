@@ -1,5 +1,11 @@
 The VistSOS data visualization framework will allow users to configure and customize static and dynamic charts populated with data coming from istSOS. This visualizations can be included in external websites as Web Components with minimum configuration effort.
 
+## VistSOS components diagram
+
+In the following diagram it is possible to visualize the main VistSOS components and the relations among them:
+
+![VistSOS component diagram](https://github.com/felipe07/VistSOS-1/blob/master/media/vistsos-diagram-transparent.png)
+
 ## How to use it
 
 To use VistSOS modify your HTML document like this:
@@ -210,12 +216,6 @@ Multiple bar histogram chart
     </istsos-chart>
 </div>
 ```
-
-## VistSOS components diagram
-
-In the following diagram it is possible to visualize the main VistSOS components and the relations among them:
-
-![VistSOS component diagram](https://github.com/felipe07/VistSOS-1/blob/master/media/vistsos-diagram-transparent.png)
 
 ## Related links
 
