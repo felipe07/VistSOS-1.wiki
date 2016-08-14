@@ -98,6 +98,8 @@ Line and Multi-series chart:
 </div>
 ```
 
+![Multi-series chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multiseries-chart.png)
+
 ```html
 <div id="f2a24b61">
     <istsos-chart type="line"
@@ -118,6 +120,8 @@ Note: The difference between line and multi-series chart is the list of procedur
 
 Multi-variable chart:
 
+![Multi-variable chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multivariable-chart.png)
+
 ```html
 <div id="f2a24b63">
     <istsos-chart type="multivariable"
@@ -137,6 +141,8 @@ Multi-variable chart:
 
 Overview-detail chart:
 
+![Overview-detail chart](https://github.com/felipe07/VistSOS-1/blob/master/media/overview-detail-chart.png)
+
 ```html
 <div id="f2a24b64">
     <istsos-chart type="overview-detail"
@@ -155,6 +161,8 @@ Overview-detail chart:
 ```
 
 Single bar histogram chart
+
+![Single bar histogram chart](https://github.com/felipe07/VistSOS-1/blob/master/media/single-bar-histogram-chart.png)
 
 ```html
 <div id="f2a24b65">
@@ -179,6 +187,8 @@ Single bar histogram chart
 Note: In the single bar histogram in example two parameters (color and color2) are passed to define the bar and hover effect color respectively.
 
 Multiple bar histogram chart
+
+![Multiple bar histogram chart chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multiple-bar-histogram-chart.png)
 
 ```html
 <div id="f2a24b62">
