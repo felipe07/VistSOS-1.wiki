@@ -68,10 +68,12 @@ Common parameters for all charts:
 | height     | Total height of the chart.            | String.	                                          | No        |
 | divId	     | Id of the div containing the chart.   | String representing the id of div.	          | Yes       |
 
-Specific parameters for Line / Multi-series chart:
+Specific parameters for histogram chart:
 
-| Parameter  | Description                           | Allowed values / Format                         | Mandatory  |
-| :----------| :-------------------------------------| :---------------------------------------------- | :----------|
+| Parameter         | Description                           | Allowed values / Format                      | Mandatory  |
+| :----------       | :------------------------------------ | :------------------------------------------- | :----------|
+| aggregateInterval | Time interval used to aggregate the observations. | ISO 8601 duration. (e.g.: P1DT = 1 Day, PT12H = 12 hours). |Yes |
+| aggregateFunction | Function used to compute the value of the aggregation on each time interval. | AVG, SUM, MAX, MIN	| Yes |
 
 
 ## Examples
