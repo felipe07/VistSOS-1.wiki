@@ -213,5 +213,5 @@ Multiple bar histogram chart
 
 ## Related links
 
-[istSOS documentation](http://istsos.org/en/latest/doc/)
-[VistSOS Backlog](http://istsos.org/en/latest/doc/)
+* [istSOS documentation](http://istsos.org/en/latest/doc/)
+* [VistSOS Backlog](http://istsos.org/en/latest/doc/)
