@@ -29,7 +29,7 @@ Then inside the body of the HTML document include a declaration of a chart with 
     </istsos-chart>
   </div>
 ```
-The previous example define the configuration for a line chart populated with observations taken during the period 2014-05-07T00:00 until 2014-05-08T00:00 and stored in the server http://istsos.org/istsos for offering and procedure BELLINZONA.
+The previous example define the configuration for a line chart populated with observations taken during the period 2014-05-07T00:00 until 2014-05-08T00:00 and stored in the server http://istsos.org/istsos for the offering and the procedure BELLINZONA.
 
 Note: the id of the div and the parameter 'divId' of the istsos-chart element should match.
 
