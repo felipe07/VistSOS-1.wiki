@@ -220,5 +220,5 @@ Multiple bar histogram chart
 ## Related links
 
 * [VistSOS showcase](http://131.175.143.71/vistsos/test/showcase/#line)
-* [istSOS documentation](http://istsos.org/en/latest/doc/)
 * [VistSOS backlog](https://github.com/felipe07/VistSOS-1/wiki/backlog)
+* [istSOS documentation](http://istsos.org/en/latest/doc/)
