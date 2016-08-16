@@ -33,7 +33,7 @@ Then inside the body of the HTML document include a declaration of a chart with 
      height="250"
      divId="f2a24b61">
     </istsos-chart>
-  </div>
+</div>
 ```
 The previous example define the configuration for a line chart populated with observations taken during the period 2014-05-07T00:00 until 2014-05-08T00:00 and stored in the server http://istsos.org/istsos for the offering and the procedure BELLINZONA.
 
