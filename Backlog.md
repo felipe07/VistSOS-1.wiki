@@ -8,7 +8,7 @@ This section contains a list of features to be implemented and a list of bugs di
 | F002 | Parameterize range color for multiple bar histogram. |
 | F003 | Add support for more than one server. |
 | F004 | Add support for more than one offering. |
-| F005 | Implement cumulative histogram. |
+| F005 | Cumulative histogram: order legends of scales, improve tooltip, add support for all observed properties. |
 | F006 | Implement histogram divided in parts. |
 | F007 | Implement series and stats with buffers (historic average, historic min - max area and historic 30% interval). |
 
