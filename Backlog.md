@@ -11,6 +11,7 @@ This section contains a list of features to be implemented and a list of bugs di
 | F005 | Cumulative histogram: order legends according to categories (e.g., 0 - 5 °C then 10 - 15 °C and so on), improve tooltip, add support for all observed properties. |
 | F006 | Implement histogram divided in parts. |
 | F007 | Implement series and stats with buffers (historic average, historic min - max area and historic 30% interval). |
+| F008 | Allow as much as x axis labels to appear (without rotating them) as long as they don't overlap affecting the quality of the chart. |
 
 ## Bugs
 
