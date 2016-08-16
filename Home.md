@@ -49,6 +49,7 @@ The property 'type' can take one of the following values:
 * multivariable
 * overview-detail
 * histogram
+* cumulative histogram
 
 The observed properties supported are:
 
@@ -82,6 +83,12 @@ Specific parameters for histogram chart:
 | :----------       | :------------------------------------ | :------------------------------------------- | :----------|
 | aggregateInterval | Time interval used to aggregate the observations. | ISO 8601 duration. (e.g.: P1DT = 1 Day, PT12H = 12 hours). |Yes |
 | aggregateFunction | Function used to compute the value of the aggregation on each time interval. | AVG, SUM, MAX, MIN	| Yes |
+
+Specific parameters for cumulative histogram chart:
+
+| Parameter         | Description                           | Allowed values / Format                      | Mandatory  |
+| :----------       | :------------------------------------ | :------------------------------------------- | :----------|
+| cumulativePeriod  | Period of time used to aggregate the observations. | day (day of month), month, year |Yes |
 
 ## Examples
 
