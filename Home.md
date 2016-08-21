@@ -49,7 +49,7 @@ The property 'type' can take one of the following values:
 * multivariable
 * overview-detail
 * histogram
-* cumulative histogram
+* cumulative-histogram
 
 The observed properties supported are:
 
