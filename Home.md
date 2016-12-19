@@ -76,6 +76,8 @@ Common parameters for all charts:
 | width	     | Total width of the chart.             | String.                                            | No        |
 | height     | Total height of the chart.            | String.	                                          | No        |
 | divId	     | Id of the div containing the chart.   | String representing the id of div.	          | Yes       |
+| user     | User name if authentication is requiered.            | String.	                          | No        |
+| password	     | Password if authentication is requiered.   | String.	          | No       |
 
 Specific parameters for histogram chart:
 
