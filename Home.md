@@ -242,7 +242,7 @@ If authentication is requiered by the istSOS REST API you can add the username a
      until="2014-05-08T00:00"
      width="500"
      height="250"
-     user="root"
+     user="visitor"
      password="Xajhysy1298"
      divId="f2a24b61">
     </istsos-chart>
