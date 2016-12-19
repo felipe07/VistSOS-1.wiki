@@ -226,7 +226,7 @@ Multiple bar histogram chart
 </div>
 ```
 
-Authentication
+## Authentication
 
 If authentication is requiered by the istSOS REST API you can add the username and password parameters:
 
