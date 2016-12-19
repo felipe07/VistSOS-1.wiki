@@ -226,6 +226,29 @@ Multiple bar histogram chart
 </div>
 ```
 
+Authentication
+
+If authentication is requiered by the istSOS REST API you can add the username and password parameters:
+
+```html
+<div id="f2a24b61">
+    <istsos-chart type="line"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature"
+     from="2014-05-07T00:00"
+     until="2014-05-08T00:00"
+     width="500"
+     height="250"
+     user="root"
+     password="Xajhysy1298"
+     divId="f2a24b61">
+    </istsos-chart>
+</div>
+```
+
 ## Related links
 
 * [VistSOS showcase](http://131.175.143.71/vistsos/test/showcase/#line)
