@@ -251,6 +251,6 @@ If authentication is requiered by the istSOS REST API you can add the username a
 
 ## Related links
 
-* [VistSOS showcase](http://18.194.19.26/VistSOS-1/test/showcase/)
+* [VistSOS showcase](http://showcase.vistsos.rf.gd/VistSOS-1/test/showcase/)
 * [VistSOS backlog](https://github.com/felipe07/VistSOS-1/wiki/backlog)
 * [istSOS documentation](http://istsos.org/en/latest/doc/)
